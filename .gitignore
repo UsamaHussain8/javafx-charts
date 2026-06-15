@@ -1,0 +1,15 @@
+# Maven build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# jpackage staging/output
+stage/
+dist/
+
+# OS cruft
+.DS_Store
+Thumbs.db
